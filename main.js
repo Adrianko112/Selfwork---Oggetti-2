@@ -91,9 +91,9 @@ let rubrica = {
 
 }
 
-//  rubrica.mostra_contatti();
-//  rubrica.aggiungi_contatto('michele', 436326256);
-//  rubrica.elimina_contatto('');
-//  rubrica.mostra_contatto('Adriano');
-//  rubrica.modifica_contatto('Adriano', 5);
+rubrica.mostra_contatti();
+rubrica.aggiungi_contatto('michele', 436326256);
+rubrica.elimina_contatto('Paola');
+rubrica.mostra_contatto('Adriano');
+rubrica.modifica_contatto('Adriano', 5);
 
